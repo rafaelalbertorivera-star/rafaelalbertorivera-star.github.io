@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Química Orgánica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- barra de navegacion -->
+<div class="navbar">
+    <div class="logo">
+        <span>⚗️</span> QuímicaOrg
+    </div>
+    <div class="menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#temas">Temas</a>
+        <a href="#aplicaciones">Aplicaciones</a>
+        <a href="#historia">Historia</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#referencias">Referencias</a>
+    </div>
+</div>
+
+<!-- seccion principal con el titulo -->
+<div class="hero" id="inicio">
+    <p class="iconos-quimica">⚗️ 🧪 🔬</p>
+    <h1>Química Orgánica</h1>
+
+    <!-- molecula hecha con svg, me costo trabajo pero quedo bien -->
+    <svg width="220" height="60" viewBox="0 0 220 60" style="display:block; margin: 0 auto 20px;">
+        <circle cx="20" cy="30" r="12" fill="#4ea8de"/>
+        <line x1="32" y1="30" x2="58" y2="30" stroke="#555" stroke-width="2.5"/>
+        <circle cx="70" cy="30" r="12" fill="#74c69d"/>
+        <line x1="82" y1="30" x2="108" y2="30" stroke="#555" stroke-width="2.5"/>
+        <circle cx="120" cy="30" r="12" fill="#f9844a"/>
+        <line x1="132" y1="30" x2="150" y2="18" stroke="#555" stroke-width="2.5"/>
+        <circle cx="160" cy="12" r="10" fill="#4ea8de"/>
+        <line x1="132" y1="30" x2="150" y2="42" stroke="#555" stroke-width="2.5"/>
+        <circle cx="160" cy="48" r="10" fill="#90e0ef"/>
+        <line x1="170" y1="30" x2="192" y2="30" stroke="#555" stroke-width="2.5"/>
+        <circle cx="202" cy="30" r="12" fill="#f48c06"/>
+    </svg>
+
+    <div class="subtitulo-badge">Estudio de los compuestos del carbono</div>
+</div>
+
+<!-- fila de dos columnas -->
+<div class="fila" id="temas">
+
+    <div class="tarjeta azul">
+        <h2>¿Qué es la Química Orgánica?</h2>
+        <p>
+            Es la rama de la química que estudia los compuestos que contienen carbono.
+            Estos compuestos son la base de la vida y de muchos materiales del dia a dia,
+            como los plasticos, medicamentos y combustibles.
+        </p>
+        <p style="margin-top:10px;">
+            La palabra "organica" viene de que antes se creia que estos compuestos solo
+            podian ser producidos por seres vivos. En 1828 Friedrich Wohler demostro que
+            eso no era verdad cuando sintetizo urea en el laboratorio.
+        </p>
+        <hr>
+
+        <h3 style="text-align:center; color:#2c7da0; margin-bottom:10px;">Átomo de Carbono</h3>
+        <div class="atomo">
+            <div class="orbita orbita-grande">
+                <div class="electron" style="top:-7px; left:50%; transform:translateX(-50%)"></div>
+                <div class="electron" style="bottom:-7px; left:50%; transform:translateX(-50%)"></div>
+                <div class="electron" style="left:-7px; top:50%; transform:translateY(-50%)"></div>
+                <div class="electron" style="right:-7px; top:50%; transform:translateY(-50%)"></div>
+            </div>
+            <div class="orbita orbita-chica">
+                <div class="electron" style="top:-6px; left:50%; transform:translateX(-50%)"></div>
+                <div class="electron" style="bottom:-6px; left:50%; transform:translateX(-50%)"></div>
+            </div>
+            <div class="nucleo">
+                <span>C</span>
+                <small>6p 6n</small>
+            </div>
+            
+            <span class="etiqueta" style="bottom:8px; left:2px;">Núcleo</span>
+            <span class="etiqueta" style="top:6px; right:2px;">e⁻</span>
+        </div>
+        <p style="font-size:0.82rem; color:#607d8b; text-align:center; margin-top:8px;">
+            Tiene 4 electrones de valencia, por eso puede formar tantos compuestos.
+        </p>
+    </div>
+
+        <div class="tarjeta naranja">
+            <h2>📋 Temas Principales</h2>
+            <ul class="lista-temas">
+                <li>
+                    <span>🔗</span>
+                    <div>
+                        <strong>Estructuras y Enlaces</strong>
+                        <p>Enlace covalente, estructuras de Lewis, hibridacion sp3, sp2, sp. Los atomos de carbono pueden formar 4 enlaces a la vez.</p>
+                    </div>
+                </li>
+                <li>
+                    <span>⛽</span>
+                    <div>
+                        <strong>Hidrocarburos</strong>
+                        <p>Alcanos, alquenos, alquinos y compuestos aromaticos como el benceno. Son los compuestos mas simples del carbono.</p>
+                    </div>
+                </li>
+                <li>
+                    <span>🔧</span>
+                    <div>
+                        <strong>Grupos Funcionales</strong>
+                        <p>Alcoholes (OH), aldehidos (CHO), cetonas, acidos carboxilicos (COOH). Determinan las propiedades quimicas del compuesto.</p>
+                    </div>
+                </li>
+                <li>
+                    <span>⚗️</span>
+                    <div>
+                        <strong>Reacciones Orgánicas</strong>
+                        <p>Sustitucion, adicion, eliminacion, oxidacion-reduccion y polimerizacion.</p>
+                    </div>
+                </li>
+                <li>
+                    <span>🧬</span>
+                    <div>
+                        <strong>Isomería</strong>
+                        <p>Compuestos con la misma formula molecular pero diferente estructura y propiedades.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+
+        <div class="tarjeta verde-agua">
+            <h2>💡 Dato Interesante</h2>
+            <p>
+                El carbono puede formar mas de
+                <strong style="color:#1d6644; font-size:1.1rem;">10 millones</strong>
+                de compuestos diferentes, gracias a que puede unirse consigo mismo
+                formando cadenas largas y estructuras complejas.
+            </p>
+            <p style="margin-top:8px;">
+                Ademas, es el cuarto elemento mas abundante en el universo y el segundo
+                en el cuerpo humano despues del oxigeno.
+            </p>
+            <div style="background:#b7e4c7; border-radius:20px; height:50px; margin-top:12px; overflow:hidden;">
+                <div style="background:linear-gradient(90deg,#52b788,#1b9e6e); width:100%; height:100%; border-radius:80px;"></div>
+            </div>
+            <small style="color:#2d6a4f;">Carbono: aprox. 85% de todos los compuestos conocidos</small>
+        </div>
+
+    </div>
+   
+    <img src="quimica.jpg" alt="imagen de quimica organica" style="display:block; margin:0 auto; width:800px; border-radius:10px;">
+    
+<!-- seccion de historia -->
+<div class="seccion-historia" id="historia">
+    <h2>📜 Historia de la Química Orgánica</h2>
+    <div class="historia-grid">
+        <div class="historia-item">
+            <div class="historia-año">1828</div>
+            <div class="historia-texto">
+                <strong>Friedrich Wöhler</strong> sintetiza urea a partir de cianato de amonio.
+                Primera vez que un compuesto organico se hizo en laboratorio sin seres vivos.
+            </div>
+        </div>
+        <div class="historia-item">
+            <div class="historia-año">1856</div>
+            <div class="historia-texto">
+                <strong>William Perkin</strong> descubre la malveina, el primer colorante
+                sintetico de la historia.
+            </div>
+        </div>
+        <div class="historia-item">
+            <div class="historia-año">1865</div>
+            <div class="historia-texto">
+                <strong>August Kekulé</strong> propone la estructura en anillo del benceno,
+                uno de los descubrimientos mas importantes de la quimica organica.
+            </div>
+        </div>
+        <div class="historia-item">
+            <div class="historia-año">1953</div>
+            <div class="historia-texto">
+                <strong>Watson y Crick</strong> descubren la estructura del ADN, la molecula
+                organica que contiene la informacion genetica de todos los seres vivos.
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- segunda fila -->
+<div class="fila" id="aplicaciones">
+
+    <div class="tarjeta verde">
+        <h2>🌍 Aplicaciones</h2>
+        <p>La quimica organica esta presente en casi todas las industrias:</p>
+        <div class="grid-apps">
+            <div class="app">
+                <div class="app-icono">💊</div>
+                <strong>Medicamentos</strong>
+                <p>Antibioticos, analgesicos y vacunas.</p>
+            </div>
+            <div class="app">
+                <div class="app-icono">⛽</div>
+                <strong>Combustibles</strong>
+                <p>Gasolina, diesel y gas natural.</p>
+            </div>
+            <div class="app">
+                <div class="app-icono">🧴</div>
+                <strong>Plasticos</strong>
+                <p>PVC, polietileno, nylon.</p>
+            </div>
+            <div class="app">
+                <div class="app-icono">🌽</div>
+                <strong>Alimentos</strong>
+                <p>Carbohidratos, proteinas y grasas.</p>
+            </div>
+            <div class="app">
+                <div class="app-icono">👗</div>
+                <strong>Textiles</strong>
+                <p>Poliester y nailon sinteticos.</p>
+            </div>
+            <div class="app">
+                <div class="app-icono">🎨</div>
+                <strong>Colorantes</strong>
+                <p>Pigmentos en tintas y pinturas.</p>
+            </div>
+        </div>
+
+        <h3 style="margin-top:20px; color:#40916c;">Ejemplos de Compuestos Orgánicos</h3>
+        <table class="tabla">
+            <tr>
+                <th>Compuesto</th>
+                <th>Formula</th>
+                <th>Uso</th>
+            </tr>
+            <tr>
+                <td>Metano</td>
+                <td>CH₄</td>
+                <td>Combustible (gas natural)</td>
+            </tr>
+            <tr>
+                <td>Etanol</td>
+                <td>C₂H₅OH</td>
+                <td>Bebidas alcoholicas, desinfectante</td>
+            </tr>
+            <tr>
+                <td>Glucosa</td>
+                <td>C₆H₁₂O₆</td>
+                <td>Fuente de energia en el cuerpo</td>
+            </tr>
+            <tr>
+                <td>Acido acetico</td>
+                <td>CH₃COOH</td>
+                <td>Vinagre, conservante</td>
+            </tr>
+            <tr>
+                <td>Benceno</td>
+                <td>C₆H₆</td>
+                <td>Fabricacion de plasticos y colorantes</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="tarjeta morado" id="recursos">
+        <h2>📚 Recursos Adicionales</h2>
+        <p>Paginas utiles para estudiar mas del tema:</p>
+
+        <a href="https://www.khanacademy.org/science/organic-chemistry" target="_blank" class="recurso">
+            <span>▶️</span>
+            <div>
+                <strong>Khan Academy</strong>
+                <p>Videos gratis en español sobre quimica organica.</p>
+            </div>
+        </a>
+        <a href="https://www.youtube.com/results?search_query=quimica+organica+basica+español" target="_blank" class="recurso">
+            <span>🎬</span>
+            <div>
+                <strong>YouTube</strong>
+                <p>Clases completas en canales educativos.</p>
+            </div>
+        </a>
+        <a href="https://pubchem.ncbi.nlm.nih.gov/" target="_blank" class="recurso">
+            <span>🔬</span>
+            <div>
+                <strong>PubChem</strong>
+                <p>Base de datos de compuestos quimicos del NCBI.</p>
+            </div>
+        </a>
+        <a href="https://www.chemguide.co.uk/" target="_blank" class="recurso">
+            <span>📄</span>
+            <div>
+                <strong>ChemGuide</strong>
+                <p>Notas y guias detalladas (en ingles).</p>
+            </div>
+        </a>
+
+        <h3 style="margin-top:20px; color:#7b5ea7;">Propiedades del Carbono</h3>
+        <ul style="margin-top:10px; padding-left:18px; font-size:0.88rem; color:#4a4a6a; line-height:2;">
+            <li>Numero atomico: 6</li>
+            <li>Masa atomica: 12.011 u</li>
+            <li>Valencia: 4 (puede formar 4 enlaces)</li>
+            <li>Electronegatividad: 2.5 (escala Pauling)</li>
+            <li>Punto de fusion (diamante): 3550 °C</li>
+            <li>Forma mas de 10 millones de compuestos</li>
+        </ul>
+    </div>
+
+</div>
+
+<!-- conclusion -->
+<div class="conclusion">
+    <h2>📝 Conclusión</h2>
+    <p>
+        La Quimica Organica es una de las ciencias mas importantes porque nos ayuda a entender
+        desde como funciona el cuerpo humano hasta como se fabrican los plasticos y medicamentos.
+        El carbono es la pieza clave de todo esto. Sus aplicaciones van desde la medicina hasta
+        la industria, pasando por los alimentos que consumimos y los materiales que usamos todos
+        los dias. Aprender esto nos abre puertas a carreras como medicina, ingenieria quimica y biotecnologia.
+    </p>
+    <a href="https://es.wikipedia.org/wiki/Qu%C3%ADmica_org%C3%A1nica" target="_blank" class="boton-mas">
+        Más Información →
+    </a>
+</div>
+
+<!-- referencias bibliograficas -->
+<div class="referencias" id="referencias">
+    <h2>📖 Referencias Bibliográficas</h2>
+    <ol class="lista-referencias">
+        <li>McMurry, J. (2012). <em>Química Orgánica</em> (8va ed.). Cengage Learning.</li>
+        <li>Wade, L. G. (2011). <em>Química Orgánica</em> (7ma ed.). Pearson Educación.</li>
+        <li>Chang, R. (2010). <em>Química</em> (10ma ed.). McGraw-Hill Interamericana.</li>
+        <li>Bruice, P. Y. (2008). <em>Química Orgánica</em> (5ta ed.). Pearson Prentice Hall.</li>
+        <li>Vollhardt, K. P. C., &amp; Schore, N. E. (2013). <em>Química Orgánica: Estructura y Función</em> (6ta ed.). Omega.</li>
+        <li>Carey, F. A. (2006). <em>Química Orgánica</em> (6ta ed.). McGraw-Hill.</li>
+        <li>Morrison, R. T., &amp; Boyd, R. N. (1998). <em>Química Orgánica</em> (5ta ed.). Addison-Wesley Iberoamericana.</li>
+        <li>Real Academia de Ciencias Exactas, Físicas y Naturales. (2021). <em>El carbono y sus compuestos</em>. Recuperado de https://rac.es</li>
+        <li>National Center for Biotechnology Information. (2023). <em>PubChem Compound Database</em>. Recuperado de https://pubchem.ncbi.nlm.nih.gov</li>
+        <li>Khan Academy. (2023). <em>Química Orgánica: Introducción</em>. Recuperado de https://es.khanacademy.org/science/organic-chemistry</li>
+    </ol>
+</div>
+
+<!-- pie de pagina -->
+<div class="footer" id="contacto">
+    <div class="footer-grid">
+        <div>
+            <h3>⚗️ QuímicaOrg</h3>
+            <p>Pagina informativa sobre Quimica Organica, proyecto escolar tercer parcial.</p>
+        </div>
+        <div>
+            <h3>Navegación</h3>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#temas">Temas</a></li>
+                <li><a href="#aplicaciones">Aplicaciones</a></li>
+                <li><a href="#historia">Historia</a></li>
+                <li><a href="#referencias">Referencias</a></li>
+            </ul>
+        </div>
+        <div>
+            <h3>Datos del Proyecto</h3>
+            <p><strong>Alumno:</strong> Rafael Alberto Rivera López</p>
+            <p><strong>Docente:</strong> Edward Alizandro Arjona</p>
+            <p><strong>Escuela:</strong> Bachilleres Plantel Cancún Dos</p>
+            <p><strong>Fecha:</strong> 26 Marzo 2026</p>
+        </div>
+    </div>
+    <div class="footer-abajo">
+        <p>© 2026 Rafael Alberto Rivera López · Bachilleres Plantel Cancún Dos · Reto en Aula 3 – Parcial 3</p>
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,557 @@
+/* estilos de la pagina de quimica organica
+   hecho por: Rafael Alberto Rivera Lopez
+   materia: Quimica
+   parcial 3 */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #2d3748;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 15px 30px;
+    border-bottom: 3px solid #4ea8de;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #2c7da0;
+}
+
+.menu a {
+    margin-left: 20px;
+    font-weight: 600;
+    color: #5a6a7a;
+    font-size: 0.95rem;
+    padding-bottom: 3px;
+    border-bottom: 2px solid transparent;
+}
+
+.menu a:hover {
+    color: #2c7da0;
+    border-bottom: 2px solid #4ea8de;
+}
+
+/* hero principal */
+.hero {
+    text-align: center;
+    padding: 60px 20px 40px;
+    background: linear-gradient(135deg, #e8f4fd, #d8f3dc);
+}
+
+.iconos-quimica {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    letter-spacing: 10px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #2c7da0;
+    margin-bottom: 20px;
+}
+
+.subtitulo-badge {
+    display: inline-block;
+    background-color: #52b788;
+    color: white;
+    font-weight: bold;
+    padding: 10px 35px;
+    border-radius: 50px;
+    font-size: 1rem;
+    margin-top: 5px;
+}
+
+/* fila de dos columnas */
+.fila {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 0 20px;
+}
+
+/* tarjetas */
+.tarjeta {
+    background-color: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    border-top: 5px solid gray;
+}
+
+.tarjeta:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    transition: all 0.2s;
+}
+
+.tarjeta h2 {
+    font-size: 1.15rem;
+    margin-bottom: 12px;
+}
+
+.tarjeta p {
+    font-size: 0.93rem;
+    color: #5a6a7a;
+    line-height: 1.6;
+}
+
+.tarjeta hr {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 15px 0;
+}
+
+.azul { border-top-color: #4ea8de; background-color: #f0f9ff; }
+.azul h2 { color: #2c7da0; }
+
+.naranja { border-top-color: #f9844a; background-color: #fff3e0; }
+.naranja h2 { color: #b5440a; }
+
+.verde-agua { border-top-color: #52b788; background-color: #d8f3dc; }
+.verde-agua h2 { color: #1d6644; }
+
+.verde { border-top-color: #40916c; background-color: #e8f5e9; }
+.verde h2 { color: #40916c; }
+
+.morado { border-top-color: #7b5ea7; background-color: #f3eeff; }
+.morado h2 { color: #7b5ea7; }
+
+.columna-derecha {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* atomo de carbono */
+.atomo {
+    position: relative;
+    width: 170px;
+    height: 170px;
+    margin: 0 auto 10px;
+}
+
+.orbita {
+    position: absolute;
+    border-radius: 50%;
+    border: 2px dashed rgba(78, 168, 222, 0.5);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.orbita-grande {
+    width: 155px;
+    height: 155px;
+    animation: girar 8s linear infinite;
+}
+
+.orbita-chica {
+    width: 95px;
+    height: 95px;
+    animation: girar 5s linear infinite reverse;
+}
+
+@keyframes girar {
+    from { transform: translate(-50%, -50%) rotate(0deg); }
+    to   { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+.nucleo {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background: radial-gradient(circle at 35% 35%, #4ea8de, #1a5d8a);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 800;
+    font-size: 1.1rem;
+    box-shadow: 0 0 15px rgba(78, 168, 222, 0.6);
+    z-index: 2;
+}
+
+.nucleo small {
+    font-size: 0.45rem;
+    font-weight: normal;
+}
+
+.electron {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: radial-gradient(circle at 40% 40%, #90caf9, #1565c0);
+    border-radius: 50%;
+    box-shadow: 0 0 5px rgba(21, 101, 192, 0.6);
+}
+
+.etiqueta {
+    position: absolute;
+    font-size: 0.68rem;
+    font-weight: bold;
+    color: #2c7da0;
+    background: white;
+    border-radius: 4px;
+    padding: 1px 4px;
+}
+
+/* lista de temas */
+.lista-temas {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 5px;
+}
+
+.lista-temas li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.lista-temas li > span {
+    font-size: 1.3rem;
+    flex-shrink: 0;
+}
+
+.lista-temas strong {
+    display: block;
+    color: #8b3a00;
+    font-size: 0.92rem;
+}
+
+.lista-temas p {
+    font-size: 0.8rem;
+    color: #7a5030;
+    margin: 2px 0 0;
+}
+
+/* historia */
+.seccion-historia {
+    max-width: 1100px;
+    margin: 25px auto;
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    border-top: 5px solid #f9844a;
+}
+
+.seccion-historia h2 {
+    color: #b5440a;
+    font-size: 1.2rem;
+    margin-bottom: 18px;
+}
+
+.historia-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.historia-item {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    background: #fff3e0;
+    border-radius: 10px;
+    padding: 14px;
+}
+
+.historia-año {
+    background: #f9844a;
+    color: white;
+    font-weight: bold;
+    font-size: 0.9rem;
+    padding: 6px 10px;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.historia-texto {
+    font-size: 0.87rem;
+    color: #5a4030;
+    line-height: 1.5;
+}
+
+.historia-texto strong {
+    display: block;
+    margin-bottom: 3px;
+    color: #8b3a00;
+}
+
+/* tabla */
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 0.85rem;
+}
+
+.tabla th {
+    background-color: #40916c;
+    color: white;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+.tabla td {
+    padding: 7px 12px;
+    border-bottom: 1px solid #c8e6c9;
+    color: #2d3748;
+}
+
+.tabla tr:nth-child(even) td {
+    background-color: #f1f8f4;
+}
+
+/* apps */
+.grid-apps {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.app {
+    background: white;
+    border-radius: 10px;
+    padding: 12px 8px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.07);
+}
+
+.app:hover {
+    transform: translateY(-2px);
+    transition: transform 0.2s;
+}
+
+.app-icono {
+    font-size: 1.7rem;
+    margin-bottom: 5px;
+}
+
+.app strong {
+    display: block;
+    font-size: 0.85rem;
+    color: #40916c;
+    margin-bottom: 3px;
+}
+
+.app p {
+    font-size: 0.75rem;
+    color: #5a6a7a;
+    margin: 0;
+}
+
+/* recursos */
+.recurso {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    background: white;
+    border-radius: 10px;
+    padding: 12px;
+    margin-top: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+.recurso:hover {
+    transform: translateX(4px);
+    transition: transform 0.2s;
+}
+
+.recurso > span {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.recurso strong {
+    display: block;
+    color: #7b5ea7;
+    font-size: 0.88rem;
+}
+
+.recurso p {
+    font-size: 0.78rem;
+    color: #5a6a7a;
+    margin: 3px 0 0;
+}
+
+/* conclusion */
+.conclusion {
+    background: linear-gradient(135deg, #1a5d8a, #40916c);
+    padding: 55px 20px;
+    text-align: center;
+    color: white;
+}
+
+.conclusion h2 {
+    font-size: 1.7rem;
+    margin-bottom: 15px;
+}
+
+.conclusion p {
+    font-size: 0.97rem;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: 0 auto 25px;
+    opacity: 0.9;
+}
+
+.boton-mas {
+    display: inline-block;
+    background: white;
+    color: #2c7da0;
+    font-weight: bold;
+    padding: 12px 35px;
+    border-radius: 50px;
+    font-size: 1rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.boton-mas:hover {
+    transform: translateY(-2px);
+    transition: all 0.2s;
+}
+
+/* referencias */
+.referencias {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    border-top: 5px solid #2c7da0;
+}
+
+.referencias h2 {
+    color: #2c7da0;
+    font-size: 1.2rem;
+    margin-bottom: 18px;
+}
+
+.lista-referencias {
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.lista-referencias li {
+    font-size: 0.88rem;
+    color: #2d3748;
+    line-height: 1.6;
+    padding: 10px 14px;
+    background: #f0f4f8;
+    border-radius: 8px;
+    border-left: 4px solid #4ea8de;
+}
+
+.lista-referencias li em {
+    color: #2c7da0;
+}
+
+/* footer */
+.footer {
+    background-color: #1a2233;
+    color: #cdd5e0;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 2fr;
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px 25px;
+}
+
+.footer-grid h3 {
+    color: white;
+    font-size: 0.98rem;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #4ea8de;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.footer-grid p {
+    font-size: 0.87rem;
+    line-height: 1.7;
+    margin-bottom: 4px;
+}
+
+.footer-grid ul {
+    list-style: none;
+}
+
+.footer-grid ul li {
+    margin-bottom: 6px;
+}
+
+.footer-grid ul a {
+    font-size: 0.87rem;
+    color: #8aa0b5;
+}
+
+.footer-grid ul a:hover {
+    color: #4ea8de;
+}
+
+.footer-abajo {
+    border-top: 1px solid #2d3a4e;
+    padding: 15px 20px;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #607080;
+}
+
+/* celular */
+@media (max-width: 768px) {
+    .fila { grid-template-columns: 1fr; }
+    .grid-apps { grid-template-columns: 1fr 1fr; }
+    .footer-grid { grid-template-columns: 1fr; gap: 20px; }
+    .historia-grid { grid-template-columns: 1fr; }
+    .menu { display: none; }
+    .hero h1 { font-size: 2.3rem; }
+}
+img {
+    width: 1000px;
+    border-radius: 50px;
+    text-align: center;
+      line-height: 1.6;
+}
